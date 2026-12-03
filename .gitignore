@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+.claude/
+
+# Material de referência (fica só na máquina de quem desenvolve)
+referencia/
+gigante-referencia.zip
+PROMPT-gigante-loja.md
