@@ -40,6 +40,7 @@ export const whatsappMessages = {
   order: "Olá, Gigante! Quero acompanhar meu pedido.",
   help: (product: string) => `Olá, Gigante! Tenho uma dúvida sobre: ${product}`,
   freight: "Olá, Gigante! Quero consultar a entrega para o meu CEP.",
+  apparel: "Olá! Vi as roupas fitness no site e quero saber mais.",
 };
 
 export const topBar = [
@@ -57,6 +58,7 @@ export const nav = {
   shop: "Loja",
   offers: "Ofertas",
   categories: "Categorias",
+  apparel: "Roupas",
   contact: "Contato",
   hot: "Black Gigante",
   allShop: "Ver toda a loja",
@@ -193,6 +195,27 @@ export const home = {
   },
   categories: { kicker: "Categorias", title: "Navegue por", highlight: "categoria" },
   brands: "Marcas que você encontra na Gigante",
+  apparel: {
+    id: "roupas",
+    kicker: "G.FIT Moda Fitness",
+    title: "Roupas para combinar",
+    highlight: "com seu treino",
+    text: "Conforto e estilo, do treino para a vida. Veja os looks da G.FIT e consulte modelos, tamanhos e valores.",
+    logoAlt: "Logo da G.FIT Moda Fitness",
+    /** CONFIRMAR: se o WhatsApp das roupas é o mesmo da loja de suplementos. */
+    whatsapp: "Perguntar no WhatsApp",
+    instagram: { handle: "@usegigantefit", url: "https://www.instagram.com/usegigantefit/" },
+    lookAria: (name: string) => `${name}: ver publicação no Instagram`,
+    /** Fotos do Instagram @usegigantefit. CONFIRMAR: autorização de imagem e nomes dos looks. */
+    looks: [
+      { image: "jaqueta", post: "reel/DQgwsxhkZBC", name: "Jaqueta cinza + short-saia" },
+      { image: "legging", post: "reel/DSVTqpaD651", name: "Top + legging cinza" },
+      { image: "top", post: "reel/DTa5oylj9Ai", name: "Look preto com short" },
+      { image: "praia", post: "p/DRIvswpjxpu", name: "Cropped preto + short branco" },
+      { image: "short", post: "reel/DVMDlwkkfSw", name: "Regata branca + short preto" },
+      { image: "collection", post: "reel/DUi_vvFj2-A", name: "Coleção Clean" },
+    ],
+  },
   reviews: {
     kicker: "Avaliações reais",
     title: "A mais bem avaliada",

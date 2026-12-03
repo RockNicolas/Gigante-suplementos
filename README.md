@@ -25,7 +25,7 @@ npm run lint
 
 | Endereço | Conteúdo |
 | --- | --- |
-| `/` | Home: banner, objetivos, mais vendidos, combo, ofertas, categorias, marcas, avaliações e loja física |
+| `/` | Home: banner, objetivos, mais vendidos, combo, roupas fitness, ofertas, categorias, marcas, avaliações e loja física |
 | `/loja` | Catálogo com busca, filtros e ordenação. Os filtros ficam na URL, ex.: `/loja?cat=Creatina` |
 | `/produto/[id]` | Galeria, sabores, quantidade, cálculo de frete e abas de informação |
 | `/checkout` | Dados, entrega e pagamento |
@@ -40,7 +40,7 @@ src/
   context/      carrinho
   data/         products.ts (catálogo) e store.ts (dados e textos da loja)
   lib/          preços, filtros, máscaras e armazenamento no navegador
-public/img/     fotos dos produtos e do Instagram
+public/img/     fotos dos produtos, do Instagram e das roupas (gfit/)
 ```
 
 Preços, produtos, contatos e textos são editados em `src/data/products.ts` e `src/data/store.ts`.
@@ -66,5 +66,6 @@ Os pontos de integração estão marcados no código com `// TODO: integrar`.
 - Desconto de 10% no combo, 5% no Pix e parcelamento em 3x.
 - Prazos de entrega e de retirada.
 - Números de WhatsApp, endereço, horários e números de avaliações do Google.
+- Seção de roupas: autorização de imagem das pessoas nas fotos (vieram do Instagram @usegigantefit), nomes dos looks e qual WhatsApp atende roupas. Para a versão final, vale trocar pelas fotos originais, em maior resolução.
 
 O site está configurado para **não aparecer em buscadores** (`robots: noindex` em `src/app/layout.tsx`). Remova isso quando for publicar a versão final.

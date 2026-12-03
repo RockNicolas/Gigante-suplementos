@@ -7,7 +7,7 @@ import { Icon } from "@/components/ui/Icon";
 import { Logo } from "@/components/ui/Logo";
 import { useCart } from "@/context/CartContext";
 import { categories } from "@/data/products";
-import { nav } from "@/data/store";
+import { home, nav } from "@/data/store";
 import { categoryHref } from "@/lib/catalog";
 import { brl } from "@/lib/pricing";
 import { whatsappUrl } from "@/lib/whatsapp";
@@ -79,6 +79,7 @@ export function Header() {
                 ))}
               </ul>
             </li>
+            <li><Link href={`/#${home.apparel.id}`} className={navItem}>{nav.apparel}</Link></li>
             <li><a href="#contato" className={navItem}>{nav.contact}</a></li>
             <li className="ml-auto">
               <Link href="/loja?oferta=1" className="label-caps flex h-[38px] items-center gap-2 rounded-[9px] border border-danger/40 bg-linear-to-r from-[#1b0d0d] to-[#2a0f0f] px-3.5 text-base text-[#ffd3d3]">

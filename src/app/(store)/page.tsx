@@ -1,3 +1,4 @@
+import { Apparel } from "@/components/home/Apparel";
 import { Benefits } from "@/components/home/Benefits";
 import { BestSellers } from "@/components/home/BestSellers";
 import { Brands } from "@/components/home/Brands";
@@ -18,6 +19,7 @@ export default function HomePage() {
       <Objectives />
       <BestSellers />
       <PromoBanners />
+      <Apparel />
       <Offers />
       <Categories />
       <Brands />

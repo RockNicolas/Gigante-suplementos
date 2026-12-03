@@ -8,13 +8,14 @@ import { Logo } from "@/components/ui/Logo";
 import { useDialog } from "@/components/ui/useDialog";
 import { Veil } from "@/components/ui/Veil";
 import { categories } from "@/data/products";
-import { nav } from "@/data/store";
+import { home, nav } from "@/data/store";
 import { categoryHref, productImage } from "@/lib/catalog";
 
 const links = [
   { href: "/", label: nav.home },
   { href: "/loja", label: nav.shop },
   { href: "/loja?oferta=1", label: nav.offers },
+  { href: `/#${home.apparel.id}`, label: nav.apparel },
   { href: "#contato", label: nav.contact },
 ];
 
@@ -35,7 +36,7 @@ export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => vo
         <nav aria-label={nav.main} className="flex flex-1 flex-col">
           <ul className="grid grid-cols-2 gap-2">
             {links.map((l) => (
-              <li key={l.label}><Link href={l.href} className="label-caps flex h-11 items-center justify-center rounded-[10px] border border-line2 text-base">{l.label}</Link></li>
+              <li key={l.label} className="last:odd:col-span-2"><Link href={l.href} className="label-caps flex h-11 items-center justify-center rounded-[10px] border border-line2 text-base">{l.label}</Link></li>
             ))}
           </ul>
           <p className="label-caps mt-6 text-sm tracking-[0.2em] text-brand">{nav.categories}</p>
